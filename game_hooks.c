@@ -25,8 +25,6 @@ static const PalConfig sGameConfig = {
     .stereo_depth_scale  = 16.0f,
     .stereo_convergence  = 900.0f,
     .enable_800px_2d     = false,
-    .crop_top            = 12,   /* Crash renders 216 active lines (y=12..227) inside 512x240 */
-    .crop_bottom         = 12,
     .fps_visible_default = false,
     .enable_port_toggle  = false,
     .enable_aspect_toggle = false,
