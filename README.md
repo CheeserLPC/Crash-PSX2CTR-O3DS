@@ -4,7 +4,7 @@
 
 **No copyrighted game assets, prebuilt binaries, or lifted game C sources are included** in this repository—you must build from your own *legally obtained* MODE2/2352 `.bin` disc dump of *Crash Bandicoot* (`SCUS-94900`).
 
-> **Have a New Nintendo 3DS / New 2DS XL?** Use **[CheeserLPC/Crash-PSX2CTR](https://github.com/CheeserLPC/Crash-PSX2CTR)** instead—it is the hardware-verified **60 FPS / Stereo 3D / 800px 2D** split/OTA edition with 178 MB CIA support!
+> **Have a New Nintendo 3DS / New 2DS XL?** Use **[CheeserLPC/Crash-PSX2CTR-N3DS](https://github.com/CheeserLPC/Crash-PSX2CTR-N3DS)** instead—it is the hardware-verified **60 FPS / Stereo 3D / 800px 2D** split/OTA edition with 178 MB CIA support!
 
 ---
 
