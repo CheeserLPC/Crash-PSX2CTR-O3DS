@@ -1,0 +1,35 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Crash Bandicoot",
+  "wikidata": "Q719176",
+  "system": "PS1",
+  "type": "recomp",
+  "project": "Crash-PSX2CTR-O3DS",
+  "status": "in-progress",
+  "targets": [
+    "3DS"
+  ],
+  "toolchain": "PSX2CTR",
+  "approach": "Standalone monolithic static MIPS R3000A + GTE recompilation to native ARM11 C11 targeting Original 3DS / 2DS hardware.",
+  "original": {
+    "region": "USA",
+    "serial": "SCUS-94900"
+  },
+  "maintainers": [
+    {
+      "name": "CheeserLPC",
+      "link": "https://github.com/CheeserLPC"
+    }
+  ],
+  "links": [
+    {
+      "label": "PSX2CTR SDK",
+      "url": "https://github.com/CheeserLPC/PSX2CTR"
+    },
+    {
+      "label": "New 3DS Edition",
+      "url": "https://github.com/CheeserLPC/Crash-PSX2CTR-N3DS"
+    }
+  ],
+  "notes": "Work in progress / Pre-Alpha monolithic build for Original 3DS / 2DS (268 MHz dual-core ARM11, 128 MB FCRAM)."
+}
